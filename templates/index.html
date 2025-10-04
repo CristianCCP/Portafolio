@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{%block title%} Cristian Contreras {%endblock%}
+{% block content %}
+
+<h2 class="habilidades">mis habilidades</h2>
+<div class="forma">
+  {% for habilidad in habilidades %}
+  <section  class="cualidad">
+    <h3>{{habilidad.nombre}}</h3>
+    <div class="caja">
+            
+      <div class="icono">
+        {{habilidad.svg|safe}}
+      </div>
+      <div>
+        <p>
+          {{habilidad.descripcion}}
+        </p>  
+      </div>
+    </div>
+  </section>
+  {% endfor %}
+</div>
+
+<script src="./js/script.js"></script>
+
+{% endblock %}
+
+{%block aside%}
+<ul>
+
+</ul>
+{%endblock%}

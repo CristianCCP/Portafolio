@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{%block title%} Inicio de sesión {%endblock%}
+{%block content %}
+<body>
+    <h1 class="titulo">Inicia sesión</h1>
+    <form action="admin" method="POST" class="login-form">
+        <label for="usuario">Usuario:</label>
+        <input type="text" id="usuario" name="usuario" required>
+        <br>
+        <label for="contraseña">Contraseña:</label>
+        <input type="password" id="contraseña" name="contraseña" required>
+        <br>
+        <input type="submit" value="Iniciar sesión">
+    </form>
+</body>
+
+</body>
+
+{%endblock%}

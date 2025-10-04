@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC</title>
+    <link rel="stylesheet" href="/static/IMC/styles.css">
+</head>
+<body>
+    <div class="calculo">
+        {%if formulario%}
+        <form action="" method="POST">
+            <input type="number"  name="peso"
+            min="0" max="300" placeholder="Ingrese peso en kilogramos" style="width: 200px;" class="ingrese">
+
+            <input type="number" step="any" name="altura" min="0" max="3" placeholder="Ingrese peso en kilogramos" style="width: 200px;" class="ingrese">
+
+            <input type="submit" value="Calcular" class="botonc">
+        </form>    
+        {%endif%}
+    </div>
+
+    <div class="calculo">
+        <p class="dato">su imc = {{imc}} se le recomienda lo siguiente: </p>
+    </div>
+    <div  class="forma">
+        <h2>Alimentacion recomendada</h2>
+        {%for observacion in observaciones [0]%}
+        <p>{{observacion}}</p>
+        {%endfor%}
+    </div>
+    <div class="forma">
+        <h2>Ejercicio</h2>
+        {%for observacion in observaciones [1]%}
+        <p>{{observacion}}</p>
+        {%endfor%}
+    </div>
+    <div class="forma">
+        <h2>Rutina diaria para ti</h2>
+        {%for observacion in observaciones [2]%}
+        <p>{{observacion}}</p>
+        {%endfor%}
+
+      
+    </div>
+    <div>
+        <h2>Y de ñapa un videito!!</h2>
+        <video src="<iframe width="560 height="315" src="{{video}}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>></video>
+    </div>
+</body>
+</html>

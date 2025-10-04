@@ -1,0 +1,6 @@
+#archivo con las variables del entorno
+.env
+
+#script compilados de python
+__pycache__/
+*.pyc

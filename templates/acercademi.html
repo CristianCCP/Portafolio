@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{%block title%} Acerca de miiiiii - Cristian Contreras {%endblock%}
+{%block content %}
+
+<body>
+  <div class="perfil">
+    <div class="perfil_img">
+      <img src="/static/img/WhatsApp Image 2025-05-16 at 3.43.08 PM.jpeg" alt="Yo">
+    </div>
+  {%for acerca in acercad%}
+    <div class="perfil_contenido">
+      <h1>Cristian Contreras <br><span>{{acerca.rol}}</span></h1>
+      <div class="CENTRAR">
+        <p class="contexto"> {{acerca.descripcion}}
+      </div>
+
+        <div>
+          <a href="https://api.whatsapp.com/send?phone=573188507512&amp;text=desde mi portafolio " target="_blank"
+            class="contacto">
+            <button class="btn_contactar">Contactar</button>
+          </a>
+        </div>
+    </div>
+    </div>
+
+  <main class="contenedor_acerca">
+    <section>
+      <h2>Perfil profesional</h2>
+      <p>
+        {{acerca.perfil_profesional}}
+      </p>
+    </section>
+    <section>
+      <h2>Experiencial laboral</h2>
+      <p class="explab">
+        {{acerca.experiencia_laboral}}
+      </p>
+    </section>
+    {%endfor%}
+  </main>
+
+{% endblock %}
